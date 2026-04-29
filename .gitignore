@@ -1,0 +1,44 @@
+## ========== Node.js / React 前端 ==========
+node_modules/
+dist/
+build/
+.npm/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+## ========== Python / FastAPI 後端 ==========
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+*.egg-info/
+.installed.cfg
+*.egg
+
+## ========== 環境變數與機密資訊 ==========
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+
+## ========== 編輯器與系統檔案 ==========
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+## ========== 本地測試與雜項 ==========
+test_*.py
+*temp*
